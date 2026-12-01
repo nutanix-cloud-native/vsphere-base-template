@@ -39,6 +39,7 @@ on:
           - ubuntu-24
           - ubuntu-26
           - os-ubuntu
+          - rocky-9.6
           - rocky-9.7
           - rocky-9.8
           - rocky-9.9
@@ -129,6 +130,7 @@ jobs:
           - ubuntu-24
           - ubuntu-26
           - rocky-8.7
+          - rocky-9.6
           - rocky-9.7
           - rocky-9.8
           - rocky-9.9
